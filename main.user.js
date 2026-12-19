@@ -4,7 +4,7 @@
 // @version      1.0.0
 // @description  去除洛杉矶时报的订阅提示并显示更多内容（不一定能完全显示）以及去除选取限制
 // @author       鬼影233
-// @license      MIT
+// @license      MITNC-1.0
 // @match        https://www.latimes.com/*
 // @icon         https://www.latimes.com/favicon.png
 // @supportURL   https://github.com/gui-ying233/MoreFreeLAT/issues
